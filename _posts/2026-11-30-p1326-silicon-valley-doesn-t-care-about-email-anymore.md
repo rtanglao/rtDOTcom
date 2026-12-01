@@ -1,0 +1,5 @@
+---
+layout: post
+title: "LOL, email is boring but a decent non glamorous  business part 888888888 and S*bstack still sucks part  8888 :-) ; Silicon Valley doesn't care about email anymore"
+---
+[Discovered](http://rolandtanglao.com/2020/07/29/p1-blogthis-checkvist-list-links-to-blog/): Nov 30, 2026 20:26 (UTC) [LOL, email is boring but a decent non glamorous  business part 888888888 and S*bstack still sucks part  8888 :-) ; Silicon Valley doesn't care about email anymore](https://www.garbageday.email/p/silicon-valley-doesn-t-care-about-email-anymore) <-- **QUOTE**: `Simply put, the world Andreessen Horowitz and its ilk now want to build has no need for a Substack or email or journalists or readers or people. Substack spent the better part of a decade trying to use the culture war to make their glorified Patreon clone for right-wing middle-aged newspaper columnists seem sexy and dangerous and now everyone sees it for what it’s always been. Email is boring and whether AI kills us all or not, that’s not going to change.`
