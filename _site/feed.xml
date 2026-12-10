@@ -6,9 +6,28 @@
 </description>
     <link>http://rolandtanglao.com/</link>
     <atom:link href="http://rolandtanglao.com/feed.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Sun, 06 Dec 2026 10:54:08 -0700</pubDate>
-    <lastBuildDate>Sun, 06 Dec 2026 10:54:08 -0700</lastBuildDate>
+    <pubDate>Wed, 09 Dec 2026 20:22:20 -0700</pubDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:22:20 -0700</lastBuildDate>
     <generator>Jekyll v4.2.0</generator>
+    
+      <item>
+        <title>Quad 9 DNS with 100 million users, hasn't resolved mail.twc.com since November 3, 2026 maybe because DNS queries are mis-interpreted as attack traffic and filtering?!? #InfrastructureIsHardPart88888 :-) HugOps to the Quad9 and Spectrum/Charter teams trying to fix this. This breaks Thunderbird, Outlook and other 3rd party clients for folks using Spectrum/Charter email and Quad9 as their DNS provider. Workaround: switch to another DNS provider like CloudFlare who don't have this issue?!?</title>
+        <description>&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://checkvist.com/p/MVg7Me1Z01Rz7KOTRFjBf1&quot;&gt;Draft&lt;/a&gt; &lt;a href=&quot;https://rolandtanglao.com/2025/11/14/p0908-without-link-blogthis-linkless_blog_all_open/&quot;&gt;created&lt;/a&gt;: Dec 10, 2026 03:01 (UTC).&lt;/li&gt;
+  &lt;li&gt;
+    &lt;h3 id=&quot;references&quot;&gt;References&lt;/h3&gt;
+  &lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://github.com/thunderbird/thunderbird-metrics-and-reports/issues/102&quot;&gt;Draft email to Quad9 support about SERVFAIL for mail.twc.com (Spectrum) · Issue #102 · thunderbird/thunderbird-metrics-and-reports&lt;/a&gt; &amp;lt;– &lt;strong&gt;QUOTE from the CTO of Quad9&lt;/strong&gt;: &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;&quot;The support team has had several cycles of failures due to rate limits by Spectrum in unexpected ways. Queries towards their authoritative resolvers simply fail for both DNS and ICMP. **I suspect they see lots of queries as &quot;attack' traffic because they do not have any heuristics on their blocking model other than volume. Montreal is a particular problem right now,** which is where due to peering at CANIX a large number of Starlink customers come in for Canada and surrounding geographies. ...Traceroute from our unicast addresses reaches the edges of what we assume are their DNS cluster systems. So I am confident this is not within our control right now. We also have widely distributed our IP origins, so there is no reason that they should not &quot;know&quot; what our egress address space is to modify their filters to allow higher volume traffic. ... Additionally, and more worrying: **Spectrum also appears to be filtering some (all?) clients from reaching Quad9 anycast addresses on DOH ports** which is &quot;unexpected&quot; to say the least. This is already escalated, and I'll shake some more trees instead of trying to use the methods we've used previously. This has alternated between 'fixed&quot; and &quot;broken&quot; several times in several cities, but does appear to be a Spectrum-gated issue in two different problem areas. ... [Edit: we are actively trying to work on this with Spectrum/Charter ]&quot;&lt;/code&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://thunderbird.github.io/thunderbird-metrics-and-reports/LLM_INSIGHTS/REPORTS/desktop/monthly-summary-2026-11-vs-2026-10.html#issue-3&quot;&gt;Desktop LLM Insights — November 2026 ¦ Thunderbird Metrics and Reports&lt;/a&gt; &amp;lt; – &lt;strong&gt;QUOTE&lt;/strong&gt;: &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;&quot;If a Thunderbird Desktop user uses Quad9 for DNS, mail.twc.com does not resolve, so Thunderbird cannot connect to their Spectrum mail account. This was still not fixed on 2026-12-02 (Pacific time). Quad9’s DNS servers (9.9.9.9 and 9.9.9.10) return “SERVFAIL” for mail.twc.com, so Thunderbird cannot find the Spectrum mail server’s address and the connection fails. Webmail still works. Cloudflare and Google DNS return the correct address (47.43.26.4), so switching DNS fixes it. &quot;&lt;/code&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://www.reddit.com/r/Spectrum/comments/1xrvnuz/thunderbirdoutlook_cant_connect_to_mailtwccom/&quot;&gt;caseyb:: reddit:: /Spectrum:: Thunderbird/Outlook can’t connect to mail.twc.com? Check if you use Quad9 DNS &lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+        <pubDate>Wed, 09 Dec 2026 00:00:00 -0700</pubDate>
+        <link>http://rolandtanglao.com/2026/12/09/p2001-quad9-dns-broken-for-spectrum-charter-thunderbird-reasons-perhaps-because-spectrum-filtering-and-misinterpreting-dns-queries-as-attacks/</link>
+        <guid isPermaLink="true">http://rolandtanglao.com/2026/12/09/p2001-quad9-dns-broken-for-spectrum-charter-thunderbird-reasons-perhaps-because-spectrum-filtering-and-misinterpreting-dns-queries-as-attacks/</guid>
+        
+        
+      </item>
     
       <item>
         <title>ME:: tl;dr-ing Meaningful link e.g. not 'here is a link', full dates, full name of humans up front. All of this stuff is great context for human readers not sure why people thought it ever was acceptable to not give humans readers as much context as practical and not properly attribute authors. Sorry it's not. Maybe your tools make it hard to do this? Then get better tools (ha, so easy to say!) ; Scott Loftesness:: The Legibility of the Old Post</title>
@@ -141,21 +160,6 @@
         <pubDate>Sun, 29 Nov 2026 00:00:00 -0700</pubDate>
         <link>http://rolandtanglao.com/2026/11/29/p0710-installed-linux-mint-xfce-on-macbook-air-2012/</link>
         <guid isPermaLink="true">http://rolandtanglao.com/2026/11/29/p0710-installed-linux-mint-xfce-on-macbook-air-2012/</guid>
-        
-        
-      </item>
-    
-      <item>
-        <title>OMG episode 1 was intense. highly recommended but no subtitles in English until February 2027 when it streams in Canada! Babylon Berlin - Staffel 5 der Serie - jetzt streamen!</title>
-        <description>&lt;p&gt;&lt;a href=&quot;http://rolandtanglao.com/2020/07/29/p1-blogthis-checkvist-list-links-to-blog/&quot;&gt;Discovered&lt;/a&gt;: Nov 29, 2026 05:58 (UTC) &lt;a href=&quot;https://www.ardmediathek.de/video/babylon-berlin/folge-1-staffel-5-oder-babylon-berlin-s05-e01/ard/Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2I3NWI0M2E1LTUyNTgtNDczMi1hZmUxLTAzYTkzYzNhNDg2MF9nYW56ZVNlbmR1bmc&quot;&gt;OMG episode 1 was intense. highly recommended but no subtitles in English until February 2027 when it streams in Canada! Babylon Berlin - Staffel 5 der Serie - jetzt streamen!&lt;/a&gt;&lt;/p&gt;
-
-&lt;ul&gt;
-  &lt;li&gt;You need to be in Germany or have a VPN or some such :-)&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-        <pubDate>Sat, 28 Nov 2026 00:00:00 -0700</pubDate>
-        <link>http://rolandtanglao.com/2026/11/28/p2258-babylon-berlin-season5-episode1/</link>
-        <guid isPermaLink="true">http://rolandtanglao.com/2026/11/28/p2258-babylon-berlin-season5-episode1/</guid>
         
         
       </item>
