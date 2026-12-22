@@ -1,0 +1,5 @@
+---
+layout: post
+title: "ME:: public good means it doesn't destroy the environment and doesn't exploit human beings to make the 'AI's ; Manton Reece:: AI controlled only by the labs is like if we had bookstores and not public libraries. Eventually the government should run some data centers and maintain some models for the public good. This isn’t a social network. It’s about who gets access to knowledge and who shares in the wealth it creates."
+---
+[Discovered](http://rolandtanglao.com/2020/07/29/p1-blogthis-checkvist-list-links-to-blog/): Dec 21, 2026 05:55 (UTC) [ME:: public good means it doesn't destroy the environment and doesn't exploit human beings to make the 'AI's ; Manton Reece:: AI controlled only by the labs is like if we had bookstores and not public libraries. Eventually the government should run some data centers and maintain some models for the public good. This isn’t a social network. It’s about who gets access to knowledge and who shares in the wealth it creates.](https://www.manton.org/2026/12/20/ai-controlled-only-by-the.html)
