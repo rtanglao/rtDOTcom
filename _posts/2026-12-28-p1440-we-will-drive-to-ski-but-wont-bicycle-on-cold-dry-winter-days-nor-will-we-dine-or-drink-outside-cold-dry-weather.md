@@ -1,0 +1,6 @@
+---
+layout: post
+title: "ME:: Skiing or snowboarding or snowshoeing or cross country skiing  is ok in -2 or even -10 but a 15 minute bicycle ride on a dry winter's day is too much work :-) LOLZ Same with eating outside or drinking coffee outside when it's cold and dry. Quebecers do that but the rest of Canada won't LOL; bikewithade:: Instagram"
+---
+[Discovered](http://rolandtanglao.com/2020/07/29/p1-blogthis-checkvist-list-links-to-blog/): Dec 28, 2026 21:40 (UTC) [ME:: Skiing or snowboarding or snowshoeing or cross country skiing  is ok in -2 or even -10 but a 15 minute bicycle ride on a dry winter's day is too much work :-) LOLZ Same with eating outside or drinking coffee outside when it's cold and dry. Quebecers do that but the rest of Canada won't LOL; bikewithade:: Instagram](https://www.instagram.com/reels/Dhf_VwlIQoo/) <-- **QUOTE**: "We will drive to a mountain and ski in freezing weather, but somehow a 15-minute bike ride is "too cold". Oulu, Finland clears its top bike routes within 3 hours, so is it the weather or the infrastructure?  Full video: https://youtu.be/K7YVTSmbOoM  [#BikeWithAde](https://www.instagram.com/explore/tags/bikewithade/) [#WinterCycling](https://www.instagram.com/explore/tags/wintercycling/) [#UrbanPlanning](https://www.instagram.com/explore/tags/urbanplanning/)  "
+  `
